@@ -1,10 +1,7 @@
 const CACHE_NAME = "for-josie-v1";
 const APP_SHELL = [
-  "/",
-  "/index.html",
-  "/manifest.json",
-  "/icon-192.png",
-  "/icon-512.png"
+  "/icon-192(1).png",
+"/icon-512(1).png"
 ];
 
 self.addEventListener("install", event => {
